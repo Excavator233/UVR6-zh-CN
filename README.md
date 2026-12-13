@@ -1,6 +1,6 @@
 # UVR6-zh-CN
 
-> 给 Ultimate Vocal Remover 6 加上简体中文：从模型下载、分轨到音频工具，少在界面和英文教程之间来回切换。
+> Ultimate Vocal Remover 6 汉化语言包：从模型下载、分轨到音频工具，不用在界面和英文教程之间来回切换。
 
 ![Platform](https://img.shields.io/badge/Platform-Windows%2010%2F11%20x64-167E86) ![Runtime](https://img.shields.io/badge/Runtime-.NET%20Framework%204.x-39495C) ![License](https://img.shields.io/badge/License-MIT-green)
 
@@ -19,7 +19,7 @@
 ## 核心特性
 
 - **术语按音频语境区分**：Stem 为「分轨」，Shifts 为「偏移次数」，Pitch Shift 才是「移调」。
-- **缺失信息不等于不兼容**：下载中心的 N/A 显示为「未标注」，不代表不能下载，也不代表获得许可证。
+- **缺失信息不等于不兼容**：下载中心的 N/A 显示为「未标注」，不代表不能下载或者获得许可证。
 - **安装目标可核对**：自定义路径可手动选择；版本不符或遇到未知的同名文件时停止。
 - **改动可还原**：识别已知版本并支持更新、补全和卸载；等线选项可单独撤销。
 
